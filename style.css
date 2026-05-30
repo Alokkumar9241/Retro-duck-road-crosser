@@ -1,0 +1,68 @@
+/* Poori screen ko reset aur center karna */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f0f1e;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Game Board (Canvas) ka design */
+canvas {
+    background-color: #323232;
+    border: 4px solid #fff;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.5);
+    max-width: 100vw;
+    max-height: 60vh;
+}
+
+/* Mobile Controls Layout */
+.controls-container {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 360px;
+}
+
+.middle-row {
+    display: flex;
+    justify-content: space-between;
+    width: 220px;
+    margin: 5px 0;
+}
+
+/* Touch Buttons ka style */
+.nav-btn {
+    width: 75px;
+    height: 55px;
+    background-color: #505050;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 4px #333;
+    transition: all 0.1s ease;
+    touch-action: manipulation; /* Mobile lag fix karne ke liye */
+}
+
+/* Tap karne par button dabne ka effect */
+.nav-btn:active {
+    box-shadow: 0 1px #333;
+    transform: translateY(3px);
+    background-color: #404040;
+}
+
+.up-btn { background-color: #505050; }
+.down-btn { background-color: #505050; }
+.left-btn { background-color: #505050; }
+.right-btn { background-color: #505050; }
